@@ -1,0 +1,11 @@
+* text=auto
+*.cs diff=csharp text
+*.unity text merge=unityyamlmerge
+*.prefab text merge=unityyamlmerge
+*.asset text merge=unityyamlmerge
+*.meta text
+*.png binary
+*.jpg binary
+*.ttf binary
+*.otf binary
+*.zip binary

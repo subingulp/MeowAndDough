@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d688f50c2966aa41b4a02738b94c0a2, type: 3}
+  m_Name: Customer_RegularCat
+  m_EditorClassIdentifier: 
+  displayName: Regular Cat
+  looks:
+  - name: Brown cap
+    happy: {fileID: 21300000, guid: 67704f2ffc8cfef4f91ccb0b5afb66d1, type: 3}
+    neutral: {fileID: 21300000, guid: 13c35585af62b43429680a90dd0d756f, type: 3}
+    sad: {fileID: 21300000, guid: 29e512c260848a5408e6983c6310cb00, type: 3}
+    annoyed: {fileID: 21300000, guid: b89fe8883bcb74c4eae61663425b865d, type: 3}
+    mad: {fileID: 21300000, guid: bf65eb505691bf649ba7a8be048bd9ec, type: 3}
+    madTeeth: {fileID: 21300000, guid: 95a6d1242743b524a8c57c4e95add232, type: 3}
+  - name: Pink bangs
+    happy: {fileID: 21300000, guid: 66d25045d10f4034f8a96525980bf2eb, type: 3}
+    neutral: {fileID: 21300000, guid: 75803008bf32b3742a2e145adca73b00, type: 3}
+    sad: {fileID: 21300000, guid: 94c7180da1d88934e90b90efa569ef92, type: 3}
+    annoyed: {fileID: 21300000, guid: 57519a64a0b52364eb39d3cb1f400f18, type: 3}
+    mad: {fileID: 21300000, guid: d07a1244a97a34148970baa9875123e2, type: 3}
+    madTeeth: {fileID: 21300000, guid: fef2ef917796114458a1361516f6aea0, type: 3}
+  - name: Brown sweater
+    happy: {fileID: 21300000, guid: e0e5a7fb4bc5054458ce37a170cea05e, type: 3}
+    neutral: {fileID: 21300000, guid: a168b592fa4e0764cb1674700dce6c18, type: 3}
+    sad: {fileID: 21300000, guid: 743bd8ae5f0d9564797177ec86af30e9, type: 3}
+    annoyed: {fileID: 21300000, guid: ca26b603240612a4a8965a4569552f86, type: 3}
+    mad: {fileID: 21300000, guid: 9e0d3b43e6161c84fa4bfce5fb5dbb19, type: 3}
+    madTeeth: {fileID: 21300000, guid: a033eef798ef034498a5e4c79e06d22e, type: 3}
+  - name: Headphones
+    happy: {fileID: 21300000, guid: 358f5ab7ab4dd774f94b1c96e6060c30, type: 3}
+    neutral: {fileID: 21300000, guid: 376ecb5d8cf5f0245b37aaae872a8203, type: 3}
+    sad: {fileID: 21300000, guid: e6d21934c9d1b084fa1137e9be379590, type: 3}
+    annoyed: {fileID: 21300000, guid: 030e22bbaf616024d837435d9717795a, type: 3}
+    mad: {fileID: 21300000, guid: 306563df62d037147a52dd6f136b126a, type: 3}
+    madTeeth: {fileID: 21300000, guid: a4e68de337d58cf4aa203a8d4590eec6, type: 3}
+  maxPatienceSeconds: 50
+  complaintThreshold: 0.5
+  complaintLines:
+  - Hurry up...
+  - Where's my food?
+  - So hungry...
+  minItems: 1
+  maxItems: 2
+  tipMultiplier: 1
+  spawnWeight: 3

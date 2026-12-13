@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776682d8c0231864e99b43e525be1a42, type: 3}
+  m_Name: Art_MnD_Catalog
+  m_EditorClassIdentifier: 
+  labels:
+  - Uncooked_Dough
+  - Cooked_Dough
+  - Tomato_Sauce
+  - Cheese_Topping
+  - Shrimp_Topping
+  - Olive_Topping
+  - Leave_Topping
+  - Cooked_Cheese
+  - Cooked_Leaves
+  - Cooked_Onion
+  - Cooked_Shrimp_Layer
+  - Leaves_On_Pizza
+  - Olives_On_Pizza
+  - Shrimp_On_Pizza
+  - Cheese_On_Pizza
+  - Orange_Drink
+  - Orange_Drink_Topper
+  - CompletedDrink
+  - Cup
+  - Boiling_Onion
+  - Dough_Topping
+  - Tomato_Topping
+  - Pizza_Holder
+  - PizzaMakeHolder
+  - Plate
+  - Kitchen_Layout
+  - Kitchen_Layout 2
+  - cat_manager
+  sprites:
+  - {fileID: 21300000, guid: c3c9884c0ac03914d99ab81dbe863e1d, type: 3}
+  - {fileID: 21300000, guid: bdda842712e54e34281ba5f3ca0c14fa, type: 3}
+  - {fileID: 21300000, guid: 1797c40a9effdb344a6ca74bc5dc6c0a, type: 3}
+  - {fileID: 21300000, guid: be42f25ad1009b54a9d632d337807a82, type: 3}
+  - {fileID: 21300000, guid: be11c5e83bb205349a362ce4a720cd0c, type: 3}
+  - {fileID: 21300000, guid: 86b57fb5cebd6c149af717cb4fd1972a, type: 3}
+  - {fileID: 21300000, guid: 84ebbf72d9be35043b498da4e99e7adf, type: 3}
+  - {fileID: 21300000, guid: da40b268f3819454aa1a595b0ec58eeb, type: 3}
+  - {fileID: 21300000, guid: 32f8b001a53b5804c92291d1a36b4ff3, type: 3}
+  - {fileID: 21300000, guid: 6c17f4b5031edc849b12ca419c03b60c, type: 3}
+  - {fileID: 21300000, guid: 06f804a2ecea3364ab09843978f9bdb5, type: 3}
+  - {fileID: 21300000, guid: dd78ac78e0d4f24409e039219377e746, type: 3}
+  - {fileID: 21300000, guid: 9aa1736dfa3d4e54ea2b0037e8d31275, type: 3}
+  - {fileID: 21300000, guid: 4b9cc7fa2de7ed544b78acbc89efb9d7, type: 3}
+  - {fileID: 21300000, guid: 42f0e9e02466ea145901c91d3fccd468, type: 3}
+  - {fileID: 21300000, guid: 7f240f3f388742749b618809ddf207be, type: 3}
+  - {fileID: 21300000, guid: 7762884607572ec4c8713203c9052f1f, type: 3}
+  - {fileID: 21300000, guid: 520a6dabf815023408dd0fd2a81cce99, type: 3}
+  - {fileID: 21300000, guid: b357f0e4959c8a94aac178915a4c7f92, type: 3}
+  - {fileID: 21300000, guid: 3bf7d4d2dc3b47f48ba195f4f5d31252, type: 3}
+  - {fileID: 21300000, guid: 5c902759ce4fa1c49b944923e5edc4b4, type: 3}
+  - {fileID: 21300000, guid: b4aaf9c686d0ecc49a0833f2ba8ce64b, type: 3}
+  - {fileID: 21300000, guid: c0b7cce8c1f090a4f9b93cfc24db0814, type: 3}
+  - {fileID: 21300000, guid: 78aabb6931be46648bd8e31d3907e2db, type: 3}
+  - {fileID: 21300000, guid: cfb0d02bd96dbe4428b26f425dfa1ec8, type: 3}
+  - {fileID: 21300000, guid: f118b05e58023ea489944f6639077002, type: 3}
+  - {fileID: 21300000, guid: 00e82690cd260474eaac8591216f12db, type: 3}
+  - {fileID: 21300000, guid: fd6fa63253419c64f88c6210db968065, type: 3}
